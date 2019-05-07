@@ -1,0 +1,86 @@
+类、变量、方法命名
+
+## class：
+**用户User**
+**经理Manager**
+**临时性加班（经理）TemporaryOvertime**
+**部门Department**
+**员工Employee**
+**主管Director**
+**工作安排WorkArrangement**
+**加班情况OvertimeSituation**
+**请假Leave**
+**销假Report**
+**加班（员工）Overtime**
+**打卡Punch**
+**上班情况WorkSituation**
+
+## 变量：
+ID工号int
+name姓名string
+password密码string
+overtimeStartTime加班开始时间 string
+OvretimeEndTime加班结束时间 string
+temporaryOvertimeName加班人姓名 string
+emporaryOvertimeID加班人工号 int
+isEmporaryOvertime是否参与加班 bool
+employeeID员工工号 int
+employeeName员工姓名 string
+workDate工作日期 string
+assignment工作任务 string
+isDirector是否为部门主管bool
+workStatus工作状态 int
+departmentName部门名称 string
+leaveName请假人姓名 string
+leaveID请假人工号 int
+leaveReason请假原因 string
+leaveStartTime请假开始时间 string
+leaveEndTime请假预期结束时间 string
+isLeavePermitted是否准假 bool
+reportName销假人姓名 string
+reportID销假人工号 int
+reportTime销假时间 string
+overtimeThreshold加班阈值 int
+overtimeName加班人姓名 string
+overtimeID加班人工号 int
+isOvertimePermitted是否准许加班 bool
+punchName打卡人姓名 string
+punchID打卡人工号 int
+punchTime打卡时间 string
+actualStartWork实际上班时间 string
+actualEndWork实际下班时间 string
+isLate是否迟到 bool
+
+## 方法：
+login登录
+logout退出
+updateUser修改账户信息
+updateEmployee修改员工信息
+retrieveEmployee查看员工信息
+deleteEmployee人员删除
+updatePosition身份修改
+createEmployee人员添加
+releaseTemporaryOvertime发布全单位加班
+retrieveWorkSituation查看上班情况
+informTemporaryOvertime全员加班通知员工
+showWorkArrangement展示工作安排
+arrangeWork安排工作班次
+updateWorkArrangement修改本部门员工工作安排
+approveLeave请假审批
+approveReport销假处理
+approveOvertime加班审批
+retrieveWorkArrangement查看工作安排
+leaveApplicationsh申请请假
+reportApplication申请销假
+overtimeApplication申请加班
+punchin打卡上班
+punchout打卡下班
+punchinOvertime打卡加班开始
+punchoutOvertimne打卡加班结束
+leaveApplicationToDirector请假申请通知主管
+leaveResultToEmployee请假结果通知员工
+reportToDirector销假通知主管
+informOvertime提醒员工加班
+overtimeApplicationToDirector加班申请通知主管
+overtimeResultToEmployee加班申请结果通知员工
+punch打卡
